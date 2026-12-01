@@ -268,6 +268,7 @@ Your work inspires us and countless others in the community. ❤️🐾
 - <a href="https://www.flaticon.com/free-icons/cow" title="cow icons">Cow icons created by surang - Flaticon</a>
 - <a href="https://www.flaticon.com/free-icons/goat" title="goat icons">Goat icons created by Aranagraphics - Flaticon</a>
 - <a href="https://www.flaticon.com/free-icons/mouse-clicker" title="mouse clicker icons">Mouse clicker icons created by Bartama Graphic - Flaticon</a>
+- <a href="https://www.flaticon.com/free-icons/attracting-customers" title="attracting customers icons">Attracting customers icons created by ranksol graphics - Flaticon</a>
 
 
 <strong>Wikimedia Commons - Note: All assets listed below have been modified for game integration</strong>
